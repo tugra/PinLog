@@ -1,0 +1,28 @@
+name: pinlog
+description: An offline-first location saver and organizer for Android.
+publish_to: "none"
+version: 3.1.2+7
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^14.0.2
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/i18n/translations.json
+
+# Pin Android storage implementation to the last verified runtime version.
+dependency_overrides:
+  shared_preferences_android: 2.4.28

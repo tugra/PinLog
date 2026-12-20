@@ -1,0 +1,6 @@
+# Copy this file to android/key.properties and fill in your own release-signing values.
+# Never commit android/key.properties or a private keystore.
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=CHANGE_ME
+storeFile=app/your-release-key.jks
